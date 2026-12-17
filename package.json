@@ -1,0 +1,1 @@
+{"description":"NEPA took the light mid-task. My OpenClaw agent finished exactly once: write-ahead checkpoints + idempotency keys, proven by killing the runner at every step boundary.","license":"MIT","name":"nepa-proof-openclaw","scripts":{"demo":"node eval/run-eval.mjs","eval":"node eval/run-eval.mjs","test":"node --test test/*.test.mjs"},"type":"module","version":"1.0.0"}
